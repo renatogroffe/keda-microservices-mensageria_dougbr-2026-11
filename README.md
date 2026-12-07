@@ -13,3 +13,5 @@ Links importantes:
 38 pessoas
 
 Publicação BEES Brasil: https://www.linkedin.com/posts/ontem-o-escrit%C3%B3rio-do-bees-em-campinas-recebeu-ugcPost-7531410327196827648-iCxu/?utm_source=share&utm_medium=member_desktop&rcm=ACoAABZvxlkBY1nOtenYrCvnAjdg7hSNV0sLr_A
+
+Publicação DOUGR-BR: https://www.linkedin.com/posts/dougbr-devops-sre-ugcPost-7531692754389655552-Jjsg/?utm_source=share&utm_medium=member_desktop&rcm=ACoAABZvxlkBY1nOtenYrCvnAjdg7hSNV0sLr_A
