@@ -17,3 +17,5 @@ Publicação BEES Brasil: https://www.linkedin.com/posts/ontem-o-escrit%C3%B3rio
 Publicação DOUGR-BR: https://www.linkedin.com/posts/dougbr-devops-sre-ugcPost-7531692754389655552-Jjsg/?utm_source=share&utm_medium=member_desktop&rcm=ACoAABZvxlkBY1nOtenYrCvnAjdg7hSNV0sLr_A
 
 Evento no LinkedIn: https://www.linkedin.com/posts/dougbr-devops-sre-ugcPost-7531692754389655552-Jjsg/?utm_source=share&utm_medium=member_desktop&rcm=ACoAABZvxlkBY1nOtenYrCvnAjdg7hSNV0sLr_A
+
+Formulário para inscrições: https://hubconnecteventos.com.br/evento/meetupdougbees
