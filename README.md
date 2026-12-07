@@ -7,3 +7,7 @@ Links importantes:
 - Instruções para configuração do KEDA e de sua integração com Grafana + Azure Managed Prometheus: **https://github.com/renatogroffe/keda_operator-aks-managed_prometheus**
 - Dashboard para acompanhamento da escalabilidade de Deployments com KEDA: **https://github.com/renatogroffe/grafana-dashboard-keda-deployments-scalability**
 - Manifestos para deployment da aplicação e configuração do Scaled Object: **https://github.com/renatogroffe/kubernetes-keda-azurequeueatorage_consumergenerico**
+
+===
+
+38 pessoas
