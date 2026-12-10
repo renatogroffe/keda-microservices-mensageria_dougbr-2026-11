@@ -42,6 +42,14 @@ Deixo aqui meus agradecimentos ao **Levi Leopoldino Alves (DOUGBR)**, ao **Emers
 
 ![Público 3](img/publico-03.jpg)
 
+![Público 4](img/publico-09.jpg)
+
+![Público 5](img/publico-10.jpg)
+
+![Público 6](img/publico-11.jpg)
+
+![Público 7](img/publico-13.jpg)
+
 ![Banner da palestra](img/banner-palestra.jpg)
 
 ![Banner do evento](img/banner-evento.png)
