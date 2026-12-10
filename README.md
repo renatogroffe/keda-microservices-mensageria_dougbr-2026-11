@@ -35,3 +35,7 @@ Acesse este [**link**](/img/) para visualizar todas as fotos da apresentação.
 Deixo aqui meus agradecimentos ao **Levi Leopoldino Alves (DOUGBR)**, ao **Emerson Silva (DOUGBR)**, ao **Inácio Antero (DOUGBR)** e ao **BEES Brasil** por todo o apoio para que eu participasse como palestrante neste evento.
 
 ---
+
+![Banner da palestra](img/banner-palestra.jpg)
+
+![Banner do evento](img/banner-evento.png)
