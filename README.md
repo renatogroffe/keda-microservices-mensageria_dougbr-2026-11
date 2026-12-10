@@ -8,14 +8,30 @@ Links importantes:
 - Dashboard para acompanhamento da escalabilidade de Deployments com KEDA: **https://github.com/renatogroffe/grafana-dashboard-keda-deployments-scalability**
 - Manifestos para deployment da aplicação e configuração do Scaled Object: **https://github.com/renatogroffe/kubernetes-keda-azurequeueatorage_consumergenerico**
 
-===
+---
 
-38 pessoas
+## Informações sobre o evento
 
-Publicação BEES Brasil: https://www.linkedin.com/posts/ontem-o-escrit%C3%B3rio-do-bees-em-campinas-recebeu-ugcPost-7531410327196827648-iCxu/?utm_source=share&utm_medium=member_desktop&rcm=ACoAABZvxlkBY1nOtenYrCvnAjdg7hSNV0sLr_A
+Título da apresentação: **Microservices, Mensageria e Escalabilidade com Kubernetes + KEDA**
 
-Publicação DOUGR-BR: https://www.linkedin.com/posts/dougbr-devops-sre-ugcPost-7531692754389655552-Jjsg/?utm_source=share&utm_medium=member_desktop&rcm=ACoAABZvxlkBY1nOtenYrCvnAjdg7hSNV0sLr_A
+Evento: **Meetup DOUGBR (DevOps User Group Brazil) + BEES**
 
-Evento no LinkedIn: https://www.linkedin.com/posts/dougbr-devops-sre-ugcPost-7531692754389655552-Jjsg/?utm_source=share&utm_medium=member_desktop&rcm=ACoAABZvxlkBY1nOtenYrCvnAjdg7hSNV0sLr_A
+Data: **24/11/2026 (terça)**
 
-Formulário para inscrições: https://hubconnecteventos.com.br/evento/meetupdougbees
+Tecnologias e tópicos abordados: **Containers, Microservices, Mensageria, Kubernetes, KEDA, Azure Kubernetes Service, Azure Queue Storage, RabbitMQ, Apache Kafka, Azure Service Bus, Azure Event Hubs, Grafana, Prometheus, Azure Managed Grafana, Azure Managed Prometheus, k9s, Linux, Azure Monitor...**
+
+Número de participantes: **38 pessoas**
+
+Link do evento (inscrições): [**Hub Connect Eventos**](https://hubconnecteventos.com.br/evento/meetupdougbees)
+
+Divulgação do evento: [**LinkedIn**](https://www.linkedin.com/posts/dougbrazil-no-bees-campinas-sp-um-meetup-ugcPost-7528438582391312384-SyNu/)
+
+O evento no LinkedIn: [**DOUGBR**](https://www.linkedin.com/posts/dougbr-devops-sre-ugcPost-7531692754389655552-Jjsg/) | [**BEES**](https://www.linkedin.com/posts/ontem-o-escrit%C3%B3rio-do-bees-em-campinas-recebeu-ugcPost-7531410327196827648-iCxu/)
+
+Local: **Escritório do BEES - Rodovia Heitor Penteado, 5421 - Bairro das Palmeiras - Campinas/SP - CEP: 13092-543**
+
+Acesse este [**link**](/img/) para visualizar todas as fotos da apresentação.
+
+Deixo aqui meus agradecimentos ao **Levi Leopoldino Alves (DOUGBR)**, ao **Emerson Silva (DOUGBR)**, ao **Inácio Antero (DOUGBR)** e ao **BEES Brasil** por todo o apoio para que eu participasse como palestrante neste evento.
+
+---
