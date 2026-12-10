@@ -42,9 +42,11 @@ Deixo aqui meus agradecimentos ao **Levi Leopoldino Alves (DOUGBR)**, ao **Emers
 
 ![Renato palestrando 3](img/renato-03.jpg)
 
-1, 2, 3
-6, 7, 8
+![Renato palestrando 4](img/renato-06.jpg)
 
+![Renato palestrando 5](img/renato-07.jpg)
+
+![Renato palestrando 6](img/renato-08.jpg)
 
 ![Público 1](img/publico-05.jpg)
 
